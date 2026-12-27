@@ -1,0 +1,522 @@
+{
+  "slug": "google-cloud-generative-ai-leader",
+  "exam": {
+    "name": "Google Cloud Certified Generative AI Leader",
+    "code": "",
+    "provider": "Google Cloud",
+    "officialUrl": "https://cloud.google.com/learn/certification/generative-ai-leader",
+    "checkedOn": "2026-12-22",
+    "summary": "Google Cloud says this certification is for anyone in any job role, with or without hands-on technical experience. The exam tests business-level knowledge of generative AI, Google Cloud's gen AI offerings, techniques to improve model output and business strategies for a successful gen AI solution. The exam guide says the focus is strategic leadership and influence, not technical implementation.",
+    "facts": [
+      {
+        "label": "Questions",
+        "value": "50 to 60 multiple choice questions",
+        "source": "https://cloud.google.com/learn/certification/generative-ai-leader"
+      },
+      {
+        "label": "Time allowed",
+        "value": "90 minutes",
+        "source": "https://cloud.google.com/learn/certification/generative-ai-leader"
+      },
+      {
+        "label": "Fee",
+        "value": "US$99, plus tax where applicable (as of December 2026)",
+        "source": "https://cloud.google.com/learn/certification/generative-ai-leader"
+      },
+      {
+        "label": "Delivery",
+        "value": "Online-proctored or onsite-proctored at a test centre",
+        "source": "https://cloud.google.com/learn/certification/generative-ai-leader"
+      },
+      {
+        "label": "Languages",
+        "value": "English, Japanese and Spanish",
+        "source": "https://cloud.google.com/learn/certification/generative-ai-leader"
+      },
+      {
+        "label": "Valid for",
+        "value": "3 years",
+        "source": "https://cloud.google.com/learn/certification/generative-ai-leader"
+      },
+      {
+        "label": "Prerequisites",
+        "value": "None",
+        "source": "https://cloud.google.com/learn/certification/generative-ai-leader"
+      },
+      {
+        "label": "Renewal",
+        "value": "Candidates may renew within the renewal eligibility period described in Google Cloud's renewal FAQs",
+        "source": "https://cloud.google.com/learn/certification/generative-ai-leader"
+      }
+    ],
+    "domains": [
+      {
+        "name": "Fundamentals of gen AI",
+        "weight": "~30%"
+      },
+      {
+        "name": "Google Cloud’s gen AI offerings",
+        "weight": "~35%"
+      },
+      {
+        "name": "Techniques to improve gen AI model output",
+        "weight": "~20%"
+      },
+      {
+        "name": "Business strategies for a successful gen AI solution",
+        "weight": "~15%"
+      }
+    ],
+    "domainsSource": "https://services.google.com/fh/files/misc/generative_ai_leader_exam_guide_english.pdf"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Fundamentals of gen AI",
+      "question": "A retailer holds several years of purchase records. None of the records carry a category or outcome label. The team wants a model to find natural groups of similar customers. Which machine learning approach fits?",
+      "options": [
+        "Supervised learning, because the model must predict a known output value",
+        "Unsupervised learning, because the model must find patterns in unlabelled data",
+        "Reinforcement learning, because the model must be rewarded for each sale",
+        "Prompt tuning, because the model must follow a fixed written instruction"
+      ],
+      "answer": 1,
+      "explanation": "Google Cloud describes unsupervised learning as taking unlabelled input data and letting the algorithm find naturally occurring patterns. It lists customer segmentation as a typical clustering task. Supervised learning is tempting because the data is historical, but it needs labelled datasets that give the correct output for each example, and these records have none.",
+      "sources": [
+        {
+          "title": "Supervised vs. unsupervised learning",
+          "url": "https://cloud.google.com/discover/supervised-vs-unsupervised-learning",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "domain": "Fundamentals of gen AI",
+      "question": "An insurer is listing its data before a gen AI project. Which of these sources is unstructured data?",
+      "options": [
+        "A relational table of policy numbers, start dates and premiums",
+        "A set of financial records queried with SQL each month",
+        "An inventory table with a strict, predefined schema",
+        "A store of recorded claim calls and customer emails"
+      ],
+      "answer": 3,
+      "explanation": "Google Cloud defines unstructured data as information with no predefined format or model, which does not fit neatly into rows and columns. Its examples include emails and audio recordings. The other three options are structured data: they follow a strict schema, sit in relational tables and can be queried with SQL. Financial records and inventory are Google Cloud's own examples of structured data.",
+      "sources": [
+        {
+          "title": "What is Unstructured Data?",
+          "url": "https://cloud.google.com/discover/unstructured-data",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "domain": "Fundamentals of gen AI",
+      "question": "A manager asks why one model can summarise reports, translate emails and draft code, when older AI projects needed a separate model for each task. Which explanation is accurate?",
+      "options": [
+        "It is a foundation model, pre-trained on a large amount of data to do a wide range of tasks",
+        "It is a task-specific model, trained on a small labelled dataset for each of the three tasks",
+        "It is a rules engine, in which developers wrote explicit instructions for every type of request",
+        "It is a clustering model, which groups each request with similar requests it has stored before"
+      ],
+      "answer": 0,
+      "explanation": "Google Cloud defines foundation models as AI models that are pre-trained on a large amount of data to do a range of tasks. It adds that their scale lets them complete tasks they were not explicitly trained to do, and that large language models are a major type of foundation model. The task-specific option describes the older approach the manager is comparing against, where each task needed its own trained model.",
+      "sources": [
+        {
+          "title": "What are foundation models?",
+          "url": "https://cloud.google.com/discover/what-are-foundation-models",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "domain": "Fundamentals of gen AI",
+      "question": "A hospital research team wants a Google model whose weights it can download, run on hardware it controls and tune for its own tasks. Which of Google's model families fits this need?",
+      "options": [
+        "Veo, because it is built to generate and edit video",
+        "Imagen, because it is built to generate images from text",
+        "Gemma, because it is a family of open models with published weights",
+        "Gemini, because it is offered as a managed model service"
+      ],
+      "answer": 2,
+      "explanation": "Google describes Gemma as a family of open models with published weights, which you can download and run on your own hardware, from a laptop or phone to a cluster you control. Google Cloud's documentation adds that Gemma models can be tuned for specific tasks. Gemini is the tempting choice, but the requirement here is to hold the weights and run them on hardware the team controls.",
+      "sources": [
+        {
+          "title": "The Gemma model family",
+          "url": "https://gemma.ai/models/",
+          "publisher": "Google"
+        },
+        {
+          "title": "Use Gemma open models",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/open-models/use-gemma",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "domain": "Fundamentals of gen AI",
+      "question": "A marketing team wants to turn a written brief and a still product photo into a short video clip. Which Google model is designed for this job?",
+      "options": [
+        "Veo, which generates video from text and from a first-frame image",
+        "Imagen, which generates and edits still images from a text prompt",
+        "Gemma, which is an open model family that produces text output",
+        "Speech-to-Text, which returns a text transcription of an audio file"
+      ],
+      "answer": 0,
+      "explanation": "Google Cloud's documentation lists text to video and first-frame image to video among Veo's features, which matches the brief. Imagen is the tempting wrong answer because the team starts with a photo, but Google Cloud describes Imagen as generating, editing and upscaling images, not video. Its documentation describes Gemma as generating text outputs, and Cloud Speech-to-Text turns speech into text.",
+      "sources": [
+        {
+          "title": "Generate videos with the Gemini platform",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/video",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Generate and edit images on Vertex AI",
+          "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/overview",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Use Gemma open models",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/open-models/use-gemma",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Cloud Speech-to-Text documentation",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "domain": "Google Cloud’s gen AI offerings",
+      "question": "A development team wants one place on Google Cloud to discover, test, customise and deploy models from Google and its partners, as well as open models. Which offering is built for this?",
+      "options": [
+        "Agent Search, which adds search and recommendations to company content",
+        "Document AI, which extracts text and fields from business documents",
+        "Agent Assist, which gives suggestions to human contact centre agents",
+        "Model Garden, which is a library of foundation and task-specific models"
+      ],
+      "answer": 3,
+      "explanation": "Google Cloud's documentation describes Model Garden as an AI and ML model library that helps you discover, test, customise and deploy models from Google and Google partners. It covers foundation models, fine-tunable models and task-specific solutions. Agent Search is tempting because it also uses Google's foundation models, but it is for building search and recommendation applications, not for choosing and deploying models.",
+      "sources": [
+        {
+          "title": "Model garden overview",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/model-garden",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Overview of Agent Search",
+          "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "domain": "Google Cloud’s gen AI offerings",
+      "question": "A contact centre wants its human agents to see suggested replies while they are in a live conversation with a customer. The suggestions should draw on the company's own uploaded content. Which offering fits?",
+      "options": [
+        "An insights tool, to analyse patterns in stored contact centre conversations",
+        "Agent Assist, to provide suggestions to human agents during the conversation",
+        "A virtual agent, to reply to the customer directly in place of a human agent",
+        "Speech-to-Text, to return a written transcription of each customer call"
+      ],
+      "answer": 1,
+      "explanation": "Google Cloud's documentation says Agent Assist uses machine learning to provide suggestions to human agents while they are in a conversation with a customer, based on your own uploaded data. The insights tool is the tempting wrong answer. Google Cloud's CX Insights documentation describes detecting and visualising patterns in contact centre data, such as sentiment and call topics, which is analysis of conversations and not live help for the agent.",
+      "sources": [
+        {
+          "title": "Agent Assist documentation",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-cx/agent-assist",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Customer Experience Insights (CX Insights)",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-cx/insights",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "domain": "Google Cloud’s gen AI offerings",
+      "question": "A legal team is reviewing the use of managed models on Google Cloud's AI platform. It asks whether the company's data will be used to train Google's models. What does Google Cloud's documentation say?",
+      "options": [
+        "Customer data is used to train shared models unless the customer opts out in the console",
+        "Customer prompts are never logged by Google for any purpose, including abuse monitoring",
+        "Google won't use customer data to train or fine-tune models without permission or instruction",
+        "Google may use customer data for training once the customer's project has been deleted"
+      ],
+      "answer": 2,
+      "explanation": "Google Cloud's documentation states that Google won't use your data to train or fine-tune any AI or ML models without your prior permission or instruction, and that this applies to all managed models on the platform. The 'never logged' option is tempting but goes too far. The same page says Google may log prompts to detect abuse, and that customers must take specific actions to achieve zero data retention.",
+      "sources": [
+        {
+          "title": "Gemini platform and zero data retention",
+          "url": "https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "domain": "Google Cloud’s gen AI offerings",
+      "question": "A company wants employees to search its own documents and website and get AI-generated answers. Its developers have limited machine learning skills and want a prebuilt option. Which Google Cloud offering fits best?",
+      "options": [
+        "Agent Search (formerly Vertex AI Search), which gives generative answers from your data",
+        "Grounding with Google Search, which connects a model to results from the public web",
+        "TPUs, which give the team accelerators to train its own search model from scratch",
+        "Document AI, which converts scanned forms and invoices into structured fields"
+      ],
+      "answer": 0,
+      "explanation": "Google Cloud's documentation says Agent Search lets developers, even those with limited machine learning skills, build search with generative AI-powered answers and summarisation. The grounding overview describes it as using retrieval-augmented generation over your website data or document sets. Grounding with Google Search is tempting, but it draws on publicly available web data, not the company's own documents.",
+      "sources": [
+        {
+          "title": "Overview of Agent Search",
+          "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Grounding overview",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/tools/grounding",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Grounding with Google Search",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/tools/grounding/grounding-with-google-search",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "domain": "Google Cloud’s gen AI offerings",
+      "question": "A finance team receives thousands of scanned invoices and receipts. It wants to pull out fields such as supplier name and total amount for expense checks. Which pre-built Google Cloud AI service is designed for this?",
+      "options": [
+        "Cloud Speech-to-Text, which is built to turn audio into a text transcription",
+        "Document AI, which is built to extract text and specific fields from documents",
+        "Agent Assist, which is built to suggest responses to human support agents",
+        "Model Garden, which is built to help teams discover and deploy AI models"
+      ],
+      "answer": 1,
+      "explanation": "Google Cloud's Document AI overview lists parsing receipts and invoices for expense report validation as a typical workflow. It describes getting the raw text from documents and then extracting the specific fields or entities needed. Model Garden is tempting because it holds many models, but it is a library for finding and deploying models, not a ready-made document processing service.",
+      "sources": [
+        {
+          "title": "Document AI overview",
+          "url": "https://docs.cloud.google.com/document-ai/docs/overview",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Model garden overview",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/model-garden",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Cloud Speech-to-Text documentation",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "domain": "Google Cloud’s gen AI offerings",
+      "question": "An agent built on a Gemini model must look up live order status in a company's order system. The team plans to use function calling. Which statement describes how function calling works?",
+      "options": [
+        "The model is retrained each night on the order database so that it already knows every status",
+        "The model connects to the order system by itself and runs the lookup with no application code",
+        "The model receives a higher temperature setting so that it can estimate the most likely status",
+        "The model outputs structured data naming the tool and parameters, and the application runs it"
+      ],
+      "answer": 3,
+      "explanation": "Google Cloud's documentation says function calling gives the model definitions of external tools. The model decides whether a tool is needed and outputs structured data naming the tool and its parameters. Your application then executes the tool and feeds the result back to the model. The option where the model runs the lookup by itself is the common misunderstanding: the application, not the model, executes the call.",
+      "sources": [
+        {
+          "title": "Introduction to function calling",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/tools/function-calling",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "domain": "Techniques to improve gen AI model output",
+      "question": "A team uses a Gemini model to assign each support ticket to one of five fixed categories. The same ticket sometimes gets different categories on repeat runs. Which parameter change should the team try first?",
+      "options": [
+        "Raise top-P, so that the model samples from a wider set of candidate tokens",
+        "Raise the maximum output tokens, so that the model can write longer responses",
+        "Lower the temperature, so that token selection becomes less random",
+        "Raise the temperature, so that the model gives more diverse responses"
+      ],
+      "answer": 2,
+      "explanation": "Google Cloud's documentation says temperature controls the degree of randomness in token selection. Lower temperatures suit prompts that need a less open-ended response, and at a temperature of 0 responses are mostly deterministic. Raising top-P is tempting because it is also a sampling setting, but the documentation says a higher top-P gives more random responses, which is the opposite of what a classifier needs.",
+      "sources": [
+        {
+          "title": "Experiment with parameter values",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/adjust-parameter-values",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "domain": "Techniques to improve gen AI model output",
+      "question": "A model extracts product details as JSON, but the key names change in style between responses. The team needs every response to follow one house format. Which prompting technique addresses this most directly?",
+      "options": [
+        "Few-shot prompting, by including a few example inputs with correctly formatted outputs",
+        "Zero-shot prompting, by sending the instruction with no examples or added context",
+        "Chain-of-thought prompting, by asking the model to reason through intermediate steps",
+        "Grounding with Google Search, by connecting the model to current public web results"
+      ],
+      "answer": 0,
+      "explanation": "Google Cloud's documentation says few-shot prompts include examples that show the model what a good response looks like, and that they are often used to regulate output formatting, phrasing and patterning. It advises pairing the examples with clear instructions. Zero-shot prompting is what the team is in effect doing already: an instruction with no examples, which leaves the format to the model.",
+      "sources": [
+        {
+          "title": "Include few-shot examples",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/few-shot-examples",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Prompt Engineering for AI Guide",
+          "url": "https://cloud.google.com/discover/what-is-prompt-engineering",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "domain": "Techniques to improve gen AI model output",
+      "question": "A news summary assistant gives out-of-date answers about events that took place after its model was trained. The answers must reflect current public information. Which approach should the team use?",
+      "options": [
+        "Lower the temperature so that the model always selects the most probable tokens",
+        "Use Grounding with Google Search to connect the model to up-to-date web information",
+        "Add few-shot examples so that the model copies the phrasing of earlier summaries",
+        "Ground the model only in the company's internal HR and finance document store"
+      ],
+      "answer": 1,
+      "explanation": "Google Cloud explains that large language models are limited to their pre-trained data, which leads to outdated responses, and that grounding supplies up-to-date information. Its documentation recommends Grounding with Google Search when you want to connect a model to world knowledge or up-to-date information on the internet. Lowering the temperature only reduces randomness. It cannot add facts the model never saw.",
+      "sources": [
+        {
+          "title": "What is Retrieval-Augmented Generation (RAG)?",
+          "url": "https://cloud.google.com/use-cases/retrieval-augmented-generation",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Grounding with Google Search",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/tools/grounding/grounding-with-google-search",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "Experiment with parameter values",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/adjust-parameter-values",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "domain": "Techniques to improve gen AI model output",
+      "question": "A planning assistant often gets multi-step calculation questions wrong when asked for the answer directly. The team wants the model to work through the problem in stages. Which prompting technique is designed for this?",
+      "options": [
+        "Zero-shot prompting, which gives a direct instruction with no examples",
+        "One-shot prompting, which gives one example of an input and its output",
+        "Role prompting, which asks the model to answer as a named persona",
+        "Chain-of-thought prompting, which asks for intermediate reasoning steps"
+      ],
+      "answer": 3,
+      "explanation": "Google Cloud's prompt engineering guide says chain-of-thought prompting encourages the model to break complex reasoning down into a series of intermediate steps, which leads to a more complete and well-structured final output. One-shot prompting is tempting because an example can help, but its purpose is to show the model the desired input and output pattern, not to make it reason step by step.",
+      "sources": [
+        {
+          "title": "Prompt Engineering for AI Guide",
+          "url": "https://cloud.google.com/discover/what-is-prompt-engineering",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "domain": "Business strategies for a successful gen AI solution",
+      "question": "A security lead argues that securing a gen AI project means protecting the model and nothing else. Which statement reflects Google's Secure AI Framework (SAIF)?",
+      "options": [
+        "SAIF is a product that encrypts model weights so that no other controls are needed",
+        "SAIF is a prompt-writing method for getting more accurate answers from a model",
+        "SAIF is a conceptual framework that addresses risks across the whole AI lifecycle",
+        "SAIF is a pricing model that sets the cost of security reviews for AI projects"
+      ],
+      "answer": 2,
+      "explanation": "Google describes SAIF as a conceptual framework to secure AI systems. Its risk map covers four component areas: data, infrastructure, model and application. Google notes that some approaches to AI security focus mainly on the model, whereas SAIF addresses risks and controls throughout the entire AI development lifecycle. The encryption option is tempting but treats SAIF as a single tool, which it is not.",
+      "sources": [
+        {
+          "title": "Google's Secure AI Framework (SAIF)",
+          "url": "https://safety.google/safety/saif/",
+          "publisher": "Google"
+        },
+        {
+          "title": "Secure AI Framework",
+          "url": "https://saif.google/secure-ai-framework",
+          "publisher": "Google"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "domain": "Business strategies for a successful gen AI solution",
+      "question": "An analytics team wants to use customer records to evaluate a gen AI system without exposing real account numbers. A separate authorised team must be able to recover the original numbers later. Which approach fits?",
+      "options": [
+        "Pseudonymisation with two-way tokens, which can be reversed with the cryptographic key",
+        "Pseudonymisation with one-way tokens, which are transformed by secure hashing",
+        "Masking, which replaces some or all characters with a symbol such as an asterisk",
+        "Deletion, which removes the account number column from the dataset entirely"
+      ],
+      "answer": 0,
+      "explanation": "Google Cloud's Sensitive Data Protection documentation defines pseudonymisation as replacing sensitive values with cryptographically generated tokens while preserving data utility. A two-way token can be reversed with the same cryptographic key that created it. One-way tokens are the tempting wrong answer: they also hide the value, but the documentation says they are transformed irreversibly, so the original numbers could not be recovered.",
+      "sources": [
+        {
+          "title": "Pseudonymization",
+          "url": "https://docs.cloud.google.com/sensitive-data-protection/docs/pseudonymization",
+          "publisher": "Google Cloud"
+        },
+        {
+          "title": "De-identifying sensitive data",
+          "url": "https://docs.cloud.google.com/sensitive-data-protection/docs/deidentify-sensitive-data",
+          "publisher": "Google Cloud"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "domain": "Business strategies for a successful gen AI solution",
+      "question": "A company has launched an internal gen AI assistant. Tests show accurate output and the system responds quickly. Leaders now want to know whether employees are using it in their daily work. Which type of KPI answers that question?",
+      "options": [
+        "Model quality KPIs, which track the accuracy and effectiveness of model output",
+        "Adoption KPIs, such as adoption rate and how often the tool is used",
+        "System quality KPIs, such as deployments, responsiveness and resource use",
+        "Business operational KPIs, which track effects on business process outcomes"
+      ],
+      "answer": 1,
+      "explanation": "Google Cloud's guidance on gen AI KPIs says gen AI success depends heavily on changes in human behaviour, so organisations need adoption metrics such as adoption rate (the percentage of active users) and frequency of use. Model quality KPIs are tempting, but they measure how accurate the output is. The scenario says accuracy is already confirmed, and an accurate tool that nobody uses delivers no productivity gain.",
+      "sources": [
+        {
+          "title": "Measuring gen AI success: A deep dive into the KPIs you need",
+          "url": "https://cloud.google.com/transform/gen-ai-kpis-measuring-ai-success-deep-dive",
+          "publisher": "Google Cloud"
+        }
+      ]
+    }
+  ],
+  "unverified": [
+    "Passing score: Google Cloud's certification page and exam guide do not publish a passing score for this exam.",
+    "Exam code: the certification page and exam guide give no exam code.",
+    "Renewal details: the renewal FAQ lists 'All other Google Cloud foundational & associate certifications' as standard exam only, with a window opening 180 days before the inactive date and adding 3 years. It does not name Generative AI Leader, and the certification page mentions both a standard exam and a renewal exam, so the exact renewal route for this certification is not confirmed.",
+    "Product names differ between Google pages. The exam guide uses 'Gemini Enterprise Agent Platform', 'Agent Platform', 'Agent Search', 'Model Garden', 'Agent Studio', 'Customer Engagement Suite', 'Conversational Agents' and 'Conversational Insights'. Google Cloud's documentation on 22 December 2026 uses 'Gemini platform', 'model garden' (lower case), 'agent search', 'the studio', 'Gemini for customer experience', 'CX Agent Studio' and 'Customer Experience Insights (CX Insights)'. The questions use names that appear on both where possible, and question 7 describes the insights tool and the virtual agent generically so that it does not depend on either name.",
+    "Conversational Insights and CX Insights: the CX Insights release notes entry for 12 January 2026 says the product has a new name, Customer Experience Insights or CX Insights, but does not state the old name in words, and the exam guide still says 'Conversational Insights'. Conversational Agents: the CX Agent Studio documentation calls CX Agent Studio the evolution of Dialogflow CX and refers to 'legacy conversational agents', while the exam guide still lists 'Conversational Agents'. Neither name is used in an option.",
+    "Gems: the exam guide lists Gems under the Gemini app. Google's Gemini Apps Help says Gems move to 'skills' on personal Google accounts from November 2026, so no Gems question is included.",
+    "Imagen: the exam guide lists Imagen as a foundation model. The only Google Cloud page read that describes Imagen sits in the older Vertex AI documentation and lists the Imagen endpoints as discontinued, with Gemini image models as replacements. The current Gemini platform image generation page does not mention Imagen, and the Google DeepMind Imagen address now shows a different image model family. Imagen is used only as a wrong option, in questions 4 and 5.",
+    "The official Generative AI Leader study guide PDF is image-based and could not be read as text, so nothing in this set relies on it.",
+    "The exam guide's objective on the core layers of gen AI (infrastructure, models, platforms, agents, applications) and 'Agent Studio versus Google AI Studio' objectives have no question, because no readable Google page was found that defines them in the exam guide's terms.",
+    "Video generation: the Gemini platform video page lists the same features for both 'Gemini Omni' and Veo. Question 5 offers Veo and no Gemini option, so the answer holds, but a learner should know Veo is no longer the only Google video model in the documentation.",
+    "Google's official sample questions (a Google Form linked from the certification page) could not be read by the checking tool, so the set was not compared against them line by line."
+  ]
+}
